@@ -1,0 +1,15 @@
+.container {
+    width: 70%;
+    min-height: 100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin:auto;
+    background-color: lightgray;
+}
+
+.wrapper {
+    border:1px solid black;
+    padding:2rem;
+    background-color: lightslategray;
+}
